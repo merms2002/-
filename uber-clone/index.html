@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UrbanRide - Ride Hailing Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top-bar">
+        <div>
+          <p class="eyebrow">UrbanRide</p>
+          <h1>Move around the city with confidence</h1>
+        </div>
+        <div class="mode-toggle" role="group" aria-label="Select user mode">
+          <button class="mode-button is-active" data-mode="rider">Rider</button>
+          <button class="mode-button" data-mode="driver">Driver</button>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="panel map-panel" aria-label="Live map">
+          <div class="map">
+            <div class="map-header">
+              <span class="dot is-live"></span>
+              Live demand map
+            </div>
+            <div class="map-body">
+              <div class="map-marker pickup">
+                <span></span>
+                Pickup
+              </div>
+              <div class="map-marker dropoff">
+                <span></span>
+                Drop-off
+              </div>
+              <div class="surge-card">
+                <p class="label">Surge</p>
+                <p class="value">1.4x</p>
+                <p class="sub">Downtown & Waterfront</p>
+              </div>
+            </div>
+          </div>
+          <div class="map-footer">
+            <div>
+              <p class="label">ETA</p>
+              <p class="value">4-6 min</p>
+            </div>
+            <div>
+              <p class="label">Price</p>
+              <p class="value">$12 - $16</p>
+            </div>
+            <div>
+              <p class="label">Vehicle</p>
+              <p class="value">Comfort</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel request-panel" aria-label="Ride request">
+          <div class="panel-header">
+            <h2>Plan your ride</h2>
+            <p>Choose your pickup, drop-off, and ride option.</p>
+          </div>
+          <form class="ride-form">
+            <label>
+              Pickup location
+              <input type="text" value="Union Station" />
+            </label>
+            <label>
+              Drop-off location
+              <input type="text" value="Harbor Square" />
+            </label>
+            <label>
+              Ride option
+              <select>
+                <option>Comfort</option>
+                <option>Economy</option>
+                <option>XL</option>
+                <option>Electric</option>
+              </select>
+            </label>
+            <button type="button" class="primary">Request ride</button>
+          </form>
+          <div class="status-card" role="status">
+            <h3>Driver match</h3>
+            <p class="status-text">We will match you with a nearby driver.</p>
+            <div class="driver-preview">
+              <div>
+                <p class="label">Driver</p>
+                <p class="value">Jordan M.</p>
+              </div>
+              <div>
+                <p class="label">Rating</p>
+                <p class="value">4.9 ★</p>
+              </div>
+              <div>
+                <p class="label">Vehicle</p>
+                <p class="value">Silver Toyota</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel insights-panel" aria-label="Operations insights">
+          <div class="panel-header">
+            <h2>Dispatch insights</h2>
+            <p>Balance driver supply and rider demand in real time.</p>
+          </div>
+          <div class="insight-grid">
+            <div class="insight-card">
+              <p class="label">Active riders</p>
+              <p class="value">326</p>
+              <p class="sub">+12% vs last hour</p>
+            </div>
+            <div class="insight-card">
+              <p class="label">Drivers online</p>
+              <p class="value">189</p>
+              <p class="sub">80% coverage</p>
+            </div>
+            <div class="insight-card">
+              <p class="label">Avg. pickup time</p>
+              <p class="value">5.2 min</p>
+              <p class="sub">On target</p>
+            </div>
+            <div class="insight-card">
+              <p class="label">Safety alerts</p>
+              <p class="value">2</p>
+              <p class="sub">Check incident log</p>
+            </div>
+          </div>
+          <div class="cta-card">
+            <div>
+              <h3>Drive with UrbanRide</h3>
+              <p>Flexible hours, real-time earnings, and safety tools built in.</p>
+            </div>
+            <button class="secondary">View driver app</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
